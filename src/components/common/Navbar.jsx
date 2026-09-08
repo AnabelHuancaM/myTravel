@@ -22,7 +22,7 @@ function Navbar() {
     >
       <div className="container">
         <a className="navbar-brand content-logo" href="/">
-          <img src="./logo.svg" className='me-3' alt="myTravel" width="50" height="50"/>
+          <img src="/logo.svg" className='me-3' alt="myTravel" width="50" height="50"/>
           <h5 className="logo-text">MyTravel</h5>
         </a>
 

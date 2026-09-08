@@ -210,7 +210,6 @@ p{
   .hero-title{
     font-family: 'Montserrat', sans-serif;
     font-weight: bold;
-    text-transform: uppercase;
     color: var(--dark);
     font-size: 40px;
   }
