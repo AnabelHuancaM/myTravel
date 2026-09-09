@@ -1,10 +1,10 @@
 
 function CTA() {
   return (
-    <section className='section container'>
-        <div className='cta-section'>
-          <h3 className=''>¿Qué esperas para perderte?</h3>
-          <p>El mundo está lleno de historias esperando ser vividas. Empieza la tuya hoy.</p>
+    <section className='cta-section section' >
+        <div className='container'>
+          <h3 className=''>¿Listo para una nueva aventura?</h3>
+          <p>El próximo grupo sale pronto. No dejes que te lo cuenten por Instagram.</p>
           <button className='btn btn-light'>Aparta mi lugar en la ruta →</button>
         </div>
     </section>

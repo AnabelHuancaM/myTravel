@@ -3,7 +3,6 @@ import FeatureCard from '../../components/cards/FeatureCard.jsx';
 import CategoryCard from '../../components/cards/CategoryCard.jsx';
 import PlaceCard from '../../components/cards/PlaceCard.jsx';
 import AboutUs from '../../components/AboutUs.jsx';
-import CTA from '../../components/common/CTA.jsx';
 
 import { categoriesData } from '../../data/categoriesData.js';
 import { destinationsData } from '../../data/destinationsData.js';
@@ -50,7 +49,7 @@ function Home() {
       </section>
 
       {/* Categorías */}
-      <section className='section'>
+      <section id='categorias' className='section'>
         <div className='container'>
           <h2 className='section-title'>Categorías</h2>
           <div className='row g-4'>
@@ -172,7 +171,6 @@ function Home() {
 
       <AboutUs />
       
-      <CTA />
     </>
   );
 }

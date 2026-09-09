@@ -5,8 +5,8 @@ function Hero() {
     <Banner 
       bgImage="/hero.webp"
       overlayGradient="linear-gradient(90deg, #FDFDFD 0%, #ffffff15 100%)"
-      containerClassName="hero"
-    >
+      containerClassName="hero">
+        
       <div className='row align-items-center'>
         <div className='col-md-6'>
           <h1 className='hero-title'>El mundo es demasiado grande para verlo desde el sofá.</h1>

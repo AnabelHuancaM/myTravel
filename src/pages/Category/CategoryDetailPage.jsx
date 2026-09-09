@@ -27,18 +27,20 @@ function CategoryDetailPage() {
     <div className="category-detail-page pb-5">
       <Banner
         bgImage={category.banner}
-        overlayGradient="linear-gradient(180deg, #FDFDFD 0%, #ffffff15 100%)"
-        className=""
-      >
-        <span className="badge bg-success mb-2 px-3 py-2 text-uppercase fs-6">Categoría</span>
-        <h1 className="display-4 fw-bold mb-2">{category.title}</h1>
-        <p className="lead" style={{ maxWidth: "700px" }}>
+        overlayGradient="linear-gradient(180deg, #FDFDFD 0%, #ffffff5e 100%)"
+        className="">
+
+        <Link to="/" className="btn btn-outline-secondary rounded-pill mb-3 px-3">
+          <i className="bi bi-arrow-left me-2"></i> Regresar
+        </Link>
+        <h1 className="hero-title">{category.title}</h1>
+        <p className="hero-text" style={{ maxWidth: "700px" }}>
           {category.description}
         </p>
       </Banner>
 
       <div className="container my-5">
-        <section className='section'>
+        {/* <section className='section'>
           <div className="row g-4">
             <div className="col-lg-8">
               <h3 className="section-title fs-4">Sobre esta categoría</h3>
@@ -59,7 +61,7 @@ function CategoryDetailPage() {
               <img src={category.card} alt={category.title} className="img-fluid rounded shadow" />
             </div>
           </div>
-        </section>
+        </section> */}
 
         <section className='section'>
           <h3 className="section-title fs-4 mb-5">Destinos en {category.title}</h3>
@@ -110,11 +112,7 @@ function CategoryDetailPage() {
           </div>
         </section>
 
-        <div className="mt-5 text-center">
-          <Link to="/" className="btn btn-outline-secondary rounded-pill px-4 py-2">
-            <i className="bi bi-arrow-left me-2"></i> Volver a la página principal
-          </Link>
-        </div>
+
       </div>
     </div>
   );

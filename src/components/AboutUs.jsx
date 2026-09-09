@@ -5,7 +5,7 @@ function AboutUs () {
         <div className='container'>
           <h2 className='section-title'>Sobre nosotros</h2>
           <div className='row ai-center'>
-            <div className='col-lg-6'>
+            <div className='col-lg-7'>
               <p>
                 Descubre el mundo como nunca antes
                 <br /><br />
@@ -18,8 +18,8 @@ function AboutUs () {
                 </p>
             </div>
 
-            <div className='col-lg-6'>
-              <img src="/nosotros.webp" alt="Destino" className='img-fluid rounded-3'/>
+            <div className='col-lg-5'>
+              <img src="/hero.webp" alt="Destino" className='img-fluid rounded-3'/>
             </div>
 
           </div>

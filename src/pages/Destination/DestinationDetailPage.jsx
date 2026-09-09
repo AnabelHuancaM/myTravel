@@ -33,12 +33,12 @@ function DestinationDetailPage() {
         {category && (
           <Link 
             to={`/categoria/${category.id}`} 
-            className="badge bg-success text-decoration-none mb-2 px-3 py-2 text-uppercase"
+            className="badge bg-light text-dark mb-2 px-3 py-2 text-uppercase text-decoration-none fw-semibold"
           >
             {category.title}
           </Link>
         )}
-        <h1 className="display-4 fw-bold mb-2">{destination.title}</h1>
+        <h1 className="destination-title">{destination.title}</h1>
         <p className="fs-5 mb-0 text-white-50">
           <i className="bi bi-geo-alt-fill text-danger me-2"></i>
           {destination.location}

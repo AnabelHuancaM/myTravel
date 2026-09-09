@@ -5,6 +5,7 @@
   --secondary-text: #258C80;
   --light: #F7F8F3;
   --shadow: rgba(100, 108, 255, 0.2) 0px 4px 12px;
+  --primary-800: #234C4A;
   /*DESIGN SYSTEM VARIABLES */
   --white: #FDFDFD;
   --black: #202020;
@@ -172,26 +173,29 @@ p{
 }
 
   .cta-section{
-  padding: 3rem 2rem;
-  border: 2px solid var(--secondary2);
-  border-radius: 8px;
-  background: linear-gradient(90deg, var(--light) 0%, var(--secondary2) 100%);
+  padding: 5rem 1rem;
+  text-align: center;
+  background-image: linear-gradient( #fdfdfdb8 0%, #ffffff15 100%), url('/cta-bg.jpg');
+  background-size: cover;
+  background-position: center;
 }
+
   .cta-section h3{
     color: var(--dark);
-    font-family: Montserrat;
-    text-transform: uppercase;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 700;
   }
     .cta-section p{
-    font-family: Open Sans;
+    font-family: 'Open Sans', sans-serif;
     color: var(--dark);
   }    
+
   .cta-section button{
-    font-family: Inter ;
+    font-family: Inter, sans-serif;
     color: var(--dark);
     border-radius: 20rem;
     padding: 0.5rem 1.5rem;
+    font-weight: 600;
   }
 
 
@@ -216,7 +220,7 @@ p{
 
   .hero-text{
     font-family: 'Open Sans', sans-serif;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--dark);
     font-size: 18px;
   }
@@ -228,20 +232,27 @@ p{
 }  
 
 
-.footer{
-  background-color: var(--dark);
+.destination-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
   color: var(--white);
+}
+
+.footer{
+  background-color: var(--secondary2);
+  color: var(--primary-800);
   padding: 5rem 0;
 }
 
   .footer h4{
-    font-family: Montserrat;
-    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
     font-weight: 600;
+    margin-bottom: 1rem;
   }
 
   .footer-text{
-    font-family: Open Sans;
+    font-family: 'Open Sans', sans-serif;
     font-size: 15px;
     font-weight: 300;
   }
