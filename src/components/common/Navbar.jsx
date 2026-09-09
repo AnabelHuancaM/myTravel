@@ -31,7 +31,7 @@ function Navbar() {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        <div className="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+{/*         <div className="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
           <ul className="nav justify-content-end">
             <li className="nav-item">
               <a className="nav-link active" aria-current="page" href="/">Inicio</a>
@@ -46,7 +46,7 @@ function Navbar() {
               <a className="nav-link" href="/contacto">Contacto</a>
             </li>
           </ul>
-        </div>
+        </div> */}
       </div>
     </nav>
   );

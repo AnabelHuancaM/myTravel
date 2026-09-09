@@ -11,11 +11,11 @@ function Footer() {
 
           <div className='col-md-4'>
             <h4 className='footer-title'>Tu próximo destino podría ser...</h4>
-              <ul class="list-unstyled mb-0">
-                <li class="mb-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i>Europa</li>
-                <li class="mb-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i>Asia</li>
-                <li class="mb-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i>Andes</li>
-                <li class="mb-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i>Perú</li>
+              <ul className="list-unstyled mb-0">
+                <li className="mb-2 d-flex align-items-center"><i className="bi bi-check-circle-fill text-success me-2"></i>Europa</li>
+                <li className="mb-2 d-flex align-items-center"><i className="bi bi-check-circle-fill text-success me-2"></i>Asia</li>
+                <li className="mb-2 d-flex align-items-center"><i className="bi bi-check-circle-fill text-success me-2"></i>Andes</li>
+                <li className="mb-2 d-flex align-items-center"><i className="bi bi-check-circle-fill text-success me-2"></i>Perú</li>
               </ul>
           </div>
 
