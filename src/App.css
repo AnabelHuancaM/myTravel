@@ -6,6 +6,7 @@
   --light: #F7F8F3;
   --shadow: rgba(100, 108, 255, 0.2) 0px 4px 12px;
   --primary-800: #234C4A;
+  --text-fort: #006054;
   /*DESIGN SYSTEM VARIABLES */
   --white: #FDFDFD;
   --black: #202020;
@@ -20,6 +21,15 @@
   --danger-hover: #CC0040;
   --info: #085667;
   --border: #D9DFEE;
+}
+
+/* Montagu */
+@font-face {
+  font-family: 'Montagu';
+  font-style: normal;
+  font-weight: bold;
+  src: url('./assets/fonts/Montagu/MontaguSlab-Bold.ttf') format('truetype');
+  font-display: swap;
 }
 
 /* Montserrat fuente */
@@ -135,10 +145,10 @@ p{
 .section-title{
   font-family: 'Montserrat', sans-serif;
   font-weight: bold;
-  color: var(--dark);
+  color: var(--primary-800);
   border-left: 8px solid var(--accent);
   padding: 0 0 0 1rem;
-  font-size: 35px;
+  font-size: 30px;
   text-transform: uppercase;
   margin-bottom: 3rem;
 }
@@ -211,17 +221,18 @@ p{
   align-items: center;
   align-content: center;
 }
+
   .hero-title{
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Montagu' ,sans-serif;
     font-weight: bold;
-    color: var(--dark);
+    color: var(--text-fort);
     font-size: 40px;
   }
 
   .hero-text{
     font-family: 'Open Sans', sans-serif;
     font-weight: 400;
-    color: var(--dark);
+    color: var(--primary-800);
     font-size: 18px;
   }
 
